@@ -1,0 +1,24 @@
+{
+    "name": "LED",
+    "version": "1.0.0",
+    "description": "Biblioteca para controle não bloqueante de LEDs com suporte a ligar, desligar, piscar e alternar estados.",
+    "keywords": [
+        "LED",
+        "arduino",
+        "esp32",
+        "controle de LED",
+        "piscar LED",
+        "alternar LED",
+        "biblioteca de LED"
+    ],
+    "authors": [
+        {
+            "name": "Neyton Duarte",
+            "email": "neyton.duarte@example.com"
+        }
+    ],
+    "license": "MIT",
+    "frameworks": "arduino",
+    "platforms": "espressif32",
+    "headers": "LED.h"
+}
